@@ -1,0 +1,17 @@
+# 交易配置
+mode: "backtest"  # 或 "live"
+
+backtest:
+  initial_capital: 1000000
+  commission: 0.0003
+  slippage: 0.0001
+
+live:
+  qmt:
+    host: "localhost"
+    port: 8888
+    account_id: "your_account_id"
+  
+  risk_management:
+    max_position_per_stock: 0.1  # 单只股票最大仓位
+    max_drawdown: 0.2  # 最大回撤限制

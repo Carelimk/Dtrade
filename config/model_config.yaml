@@ -1,0 +1,19 @@
+# 模型配置
+model_type: "deep_reinforcement_learning"  # 或 "supervised"
+
+network:
+  type: "transformer"  # 或 "lstm", "cnn"
+  hidden_size: 128
+  num_layers: 3
+  dropout: 0.1
+
+training:
+  batch_size: 64
+  learning_rate: 0.001
+  epochs: 100
+  early_stopping: true
+  patience: 10
+
+reward:
+  type: "annual_return"  # 或 "sharpe_ratio", "sortino_ratio"
+  risk_free_rate: 0.03
